@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en" data-demo>
+<head>
+<meta charset="UTF-8">
+<!-- The demo is not allowed to contact any other website. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Perigee demo</title>
+<meta name="description" content="Reads your notes and suggests who to contact, why now, and what to say. Free, with no account.">
+<meta property="og:title" content="Perigee demo">
+<meta property="og:description" content="Reads your notes and suggests who to contact, why now, and what to say. Free, with no account.">
+<meta property="og:image" content="https://aditya-o2.github.io/perigee/docs/today.jpg">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" type="image/svg+xml" href="icons/icon.svg">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="demo-bar"><span>Perigee reads your notes and suggests who to contact, and what to say. This demo uses made-up people. Nothing you type is saved or sent.</span><a id="get-copy" href="https://github.com" rel="noopener" hidden>Get your own copy</a></div>
+<div id="app"></div>
+<noscript>Perigee needs JavaScript to run.</noscript>
+<script src="vendor/react.production.min.js"></script>
+<script src="vendor/react-dom.production.min.js"></script>
+<script src="sample.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

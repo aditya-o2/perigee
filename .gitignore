@@ -1,0 +1,11 @@
+# Personal data and private settings must never be committed
+*backup*.json
+*.ics
+*.csv
+.env*
+config.js
+private/
+orbit-private/
+publish-check/
+.claude/
+.DS_Store
